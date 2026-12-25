@@ -1,0 +1,10 @@
+__pycache__/
+*.rpyc
+*.rpymc
+.aniwaffle.lock
+sample/dialogue.tab
+sample/errors.txt
+sample/log.txt
+sample/traceback.txt
+sample/game/cache/
+sample/game/saves/

@@ -1,0 +1,62 @@
+{
+ "english_07a637a7": {
+  "file": "c7d6f60459fcff77ba2a8470035f444540427b54ef3510f4305b02036aca38b7",
+  "key": "581a00374c93fc25757005bd437cf778dba2b431915e2a817ce1dc3e36e537fb",
+  "path": "voice/english_07a637a7.wav"
+ },
+ "english_2de63c36": {
+  "file": "98d5e832c50079a51220da6f860729174859fa4a799af7757afeba554b501c76",
+  "key": "84198ab7dac328868fba21295f834c8de295cb01b3efc6afbdb30add05a92e97",
+  "path": "voice/english_2de63c36.wav"
+ },
+ "english_4f2edbd6": {
+  "file": "a070b4e706842e73f74c540dd4db02b869fbb66877d01055716a88d551ef1672",
+  "key": "c36b879f251b2ca3bf4ccec8b174955c76e2a03c3b6d1094d1bfc0c5ab8c87dd",
+  "path": "voice/english_4f2edbd6.wav"
+ },
+ "english_cb9c2802": {
+  "file": "58179d1f58adabaa89495c81c60ec15be093fc1cdd09c9d4da0d63ea1d647a78",
+  "key": "30020a2215312ce979ab9f881d12b9f21eb4f91e98d4b40f4be1b801a9f01ee3",
+  "path": "voice/english_cb9c2802.wav"
+ },
+ "english_d9e82f0f": {
+  "file": "0b97838b74485c517bdee9981663a7dc815ddac07ea8b7ff66372a2dc185ea48",
+  "key": "e9916663bc18de3dda7c4e8726ba7ba02c7393211feec79a8c0b490625ec6851",
+  "path": "voice/english_d9e82f0f.wav"
+ },
+ "english_e14f75cb": {
+  "file": "179086957bb5d0fd3117be6e33931ae3ed634b3f8a7ea974300be640b6b5fad4",
+  "key": "04e611345d052a1b16ad6c422448c748564ce7e5a5f27d549e789de45b7ea037",
+  "path": "voice/english_e14f75cb.wav"
+ },
+ "japanese_580e656f": {
+  "file": "bdb269c40883e324e3e20e46407f9eef32be4d3c203e79afee9ec9e05c21a29a",
+  "key": "b89afa7cfaf971de1d1b1545e645638ad0b8d317669e7be4da9c9a58124f4978",
+  "path": "voice/japanese_580e656f.wav"
+ },
+ "japanese_6743068c": {
+  "file": "92cc347617a6469a6f88efb8854924a2c1c37ffe2ac91b9912af3efbf551dc18",
+  "key": "f8ae5c2fc2d65425b18b2ffd9723e9f88cfd6692688432517a7e4e404df2d8a3",
+  "path": "voice/japanese_6743068c.wav"
+ },
+ "japanese_771895b1": {
+  "file": "042e7d1c50c9d369d5a6bc40adf4fd987bb89e592995074f224365d221e85a5b",
+  "key": "9c9a7608c1c6b82e38f5c113dbb13baf3ff3c603e4ff0656f523d9570ffeceac",
+  "path": "voice/japanese_771895b1.wav"
+ },
+ "japanese_7ff60113": {
+  "file": "124bf03b1ec1d6125227f2e0a91cd948aa773e9f2f667d68414c1dffd3f6cfa9",
+  "key": "8ac0982b898b10f3dab47afac6fc16166ed2b17f58cbbbfdd6f1d4ca93705ded",
+  "path": "voice/japanese_7ff60113.wav"
+ },
+ "japanese_aa2d2bb3": {
+  "file": "be3bd7b1bb2d5e9d90bbdfb13f8780fa3f9402f127528d3286612d8f281c65a3",
+  "key": "e168f5a363a036b1c765ca0b766b428ba1aba3960a1a864856cbca3de83418ea",
+  "path": "voice/japanese_aa2d2bb3.wav"
+ },
+ "japanese_ae641775": {
+  "file": "c0e64ef93bcbb3f2a42852e9a246dfcc41662e2b3e4decc57239f362abda3fdf",
+  "key": "ad7236d47e616520fc5b103463bf962accc3c909f098a3f317487ca58277c9c0",
+  "path": "voice/japanese_ae641775.wav"
+ }
+}
