@@ -2,7 +2,7 @@
 
 [日本語](README.ja.md)
 
-Character voices for your [Ren'Py](https://www.renpy.org) game, down to a whisper at the player's left ear. One Python file has [Aniwaffle](https://aniwaffle.com) speak your lines and saves a sound file for each. Ren'Py plays it when the line appears.
+Character voices for your [Ren'Py](https://www.renpy.org) game, down to a whisper at the player's left ear. One Python file has [Aniwaffle](https://aniwaffle.com?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-en) speak your lines and saves a sound file for each. Ren'Py plays it when the line appears.
 
 - **One voice for English and Japanese.** Your character sounds like the same person in both.
 - **Acting that follows your script.** `k happy "Hi!"` is spoken happily. Characters whisper, shout, laugh and sigh.
@@ -17,7 +17,7 @@ The game in [`sample`](sample) speaks without a key. Download and extract the [p
 
 ## Voice your game in three steps
 
-**1. Get the tool.** Download [`aniwaffle_voice.py`](https://github.com/NaryaAI/renpy-aniwaffle/releases/latest/download/aniwaffle_voice.py), put it in the Ren'Py folder, next to `renpy.py`, and create an [Aniwaffle API key](https://aniwaffle.com/app/keys).
+**1. Get the tool.** Download [`aniwaffle_voice.py`](https://github.com/NaryaAI/renpy-aniwaffle/releases/latest/download/aniwaffle_voice.py), put it in the Ren'Py folder, next to `renpy.py`, and create an [Aniwaffle API key](https://aniwaffle.com/app/keys?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-en).
 
 **2. Choose the voices.** Open a terminal in the Ren'Py folder and run the line for your system. At the end goes the folder of your project, the one that contains `game`.
 
@@ -58,7 +58,7 @@ This lists every line with its state, such as `to send`, `voiced` or `your recor
 
 ## Direct the voice
 
-**With the expression on the line.** `happy`, `sad`, `angry`, `whispering` and other image attributes become the emotion of the voice. Under `[emotions]` in `aniwaffle.ini` you can add your own names and choose their [tags](https://aniwaffle.com/docs/emotion-tags).
+**With the expression on the line.** `happy`, `sad`, `angry`, `whispering` and other image attributes become the emotion of the voice. Under `[emotions]` in `aniwaffle.ini` you can add your own names and choose their [tags](https://aniwaffle.com/docs/emotion-tags?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-en).
 
 **For one line.** `--all --dry-run` shows the identifier of each line. Write under `[lines]` what the voice should say:
 
@@ -90,7 +90,7 @@ m rightear "右の耳には、わたし。"
 - The positions are `left:near`, `left:far`, `center`, `right:near` and `right:far`. An attribute takes one position or one emotion, plus `whispering` or `shouting`.
 - For a position and an emotion together, or without an image, write the tags under `[lines]`: `<right:far><happy>[laughing] Wait for me!</happy></right:far>`.
 - The model counts for the whole game. The default is Waffle Mono. If you change it, every line the tool voices is sent again, so choose before you voice a long script.
-- Free and Starter include a limited number of short [Stereo trials](https://aniwaffle.com/docs/stereo). They are for trying a line, not for a long scene.
+- Free and Starter include a limited number of short [Stereo trials](https://aniwaffle.com/docs/stereo?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-en). They are for trying a line, not for a long scene.
 
 ## Cost
 
@@ -100,7 +100,7 @@ Speech uses the credits of your Aniwaffle plan. The tool asks before it sends an
 - **If the connection drops, retry within 24 hours with the same API key.** Keep `aniwaffle-orders.json` and leave the line ID, voice, model and tagged text unchanged. The tool can then retrieve a completed take without a second charge. If it warns that the audio is gone, the next order may cost credits again.
 - **For another take**, delete the file the tool made for that line and run the command again. That costs credits.
 
-The standard Free plan is for personal use. For commercial projects, use a commercially licensed voice such as Kohana, Miharu or Shiho and check your [eligibility at generation time](https://aniwaffle.com/docs/api-reference#billing).
+The standard Free plan is for personal use. For commercial projects, use a commercially licensed voice such as Kohana, Miharu or Shiho and check your [eligibility at generation time](https://aniwaffle.com/docs/api-reference?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-en#billing).
 
 ## Good to know
 

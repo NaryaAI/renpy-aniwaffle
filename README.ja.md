@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-[Ren'Py](https://www.renpy.org)で作ったゲームのキャラクターに声を付けます。プレイヤーの左耳のすぐそばで、ささやかせることもできます。Pythonファイル1つが[Aniwaffle](https://aniwaffle.com)でセリフを音声にし、1行ごとのファイルに保存します。セリフが表示されると、Ren'Pyがその音声を再生します。
+[Ren'Py](https://www.renpy.org)で作ったゲームのキャラクターに声を付けます。プレイヤーの左耳のすぐそばで、ささやかせることもできます。Pythonファイル1つが[Aniwaffle](https://aniwaffle.com?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-ja)でセリフを音声にし、1行ごとのファイルに保存します。セリフが表示されると、Ren'Pyがその音声を再生します。
 
 - **日本語も英語も、同じ声。** 言語が変わっても、キャラクターの声は変わりません。
 - **スクリプトに合わせた演技。** `k happy "やあ！"`は、うれしそうに読まれます。ささやき、叫び、笑い声、ため息も使えます。
@@ -17,7 +17,7 @@
 
 ## 3つの手順で声を付ける
 
-**1. ツールを用意する。** [`aniwaffle_voice.py`](https://github.com/NaryaAI/renpy-aniwaffle/releases/latest/download/aniwaffle_voice.py)をダウンロードし、Ren'Pyのフォルダの`renpy.py`と同じ場所に置きます。[AniwaffleのAPIキー](https://aniwaffle.com/app/keys)も作っておきます。
+**1. ツールを用意する。** [`aniwaffle_voice.py`](https://github.com/NaryaAI/renpy-aniwaffle/releases/latest/download/aniwaffle_voice.py)をダウンロードし、Ren'Pyのフォルダの`renpy.py`と同じ場所に置きます。[AniwaffleのAPIキー](https://aniwaffle.com/app/keys?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-ja)も作っておきます。
 
 **2. ボイスを選ぶ。** Ren'Pyのフォルダでターミナルを開き、使っているOSの行を実行します。最後に、自分のプロジェクトのフォルダ（中に`game`があるフォルダ）を指定します。
 
@@ -58,7 +58,7 @@ lib/py3-linux-x86_64/python aniwaffle_voice.py "$HOME/Games/mygame" --all --dry-
 
 ## 声に演技を付ける
 
-**セリフに表情を書く方法。** `happy`、`sad`、`angry`、`whispering`などの画像属性が、声の感情になります。`aniwaffle.ini`の`[emotions]`で、自分で付けた名前を追加し、[タグ](https://aniwaffle.com/docs/ja/emotion-tags)を選べます。
+**セリフに表情を書く方法。** `happy`、`sad`、`angry`、`whispering`などの画像属性が、声の感情になります。`aniwaffle.ini`の`[emotions]`で、自分で付けた名前を追加し、[タグ](https://aniwaffle.com/docs/ja/emotion-tags?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-ja)を選べます。
 
 **1つのセリフだけ変える方法。** `--all --dry-run`で、セリフの識別子を確認します。声で読ませる内容を、`[lines]`の下に書きます。
 
@@ -90,7 +90,7 @@ m rightear "右の耳には、わたし。"
 - 位置は`left:near`、`left:far`、`center`、`right:near`、`right:far`の5つです。1つの属性に付けられるのは、位置か感情のどちらか1つと、`whispering`か`shouting`です。
 - 位置と感情を組み合わせるときや、画像がないときは、`[lines]`の下に`<right:far><happy>[laughing] 待ってよ！</happy></right:far>`のようにタグを書きます。
 - モデルはゲーム全体に適用されます。最初の設定はWaffle Monoです。変えると、ツールで声を付けるセリフがすべて送信し直されるので、長いスクリプトでは先に決めておきます。
-- FreeとStarterには、回数の限られた短い[Stereoの体験](https://aniwaffle.com/docs/ja/stereo)があります。セリフを試すためのもので、長い場面には足りません。
+- FreeとStarterには、回数の限られた短い[Stereoの体験](https://aniwaffle.com/docs/ja/stereo?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-ja)があります。セリフを試すためのもので、長い場面には足りません。
 
 ## クレジット
 
@@ -100,7 +100,7 @@ m rightear "右の耳には、わたし。"
 - **接続が切れたら、24時間以内に同じAPIキーでもう一度実行してください。** `aniwaffle-orders.json`を残し、セリフの識別子、ボイス、モデル、タグを含むテキストは変えないでください。生成済みの音声を追加料金なしで取得できます。音声が残っていないという警告が出た場合は、次の生成で再びクレジットがかかることがあります。
 - **別のテイクがほしいとき**は、ツールが作ったそのセリフのファイルを消して、もう一度実行します。クレジットがかかります。
 
-通常のFreeプランは個人利用向けです。商用作品にはKohana、Miharu、Shihoなど商用利用可能なボイスを選び、[生成時の利用条件](https://aniwaffle.com/docs/ja/api-reference#billing)を確認してください。
+通常のFreeプランは個人利用向けです。商用作品にはKohana、Miharu、Shihoなど商用利用可能なボイスを選び、[生成時の利用条件](https://aniwaffle.com/docs/ja/api-reference?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-ja#billing)を確認してください。
 
 ## 動作環境と制限
 
