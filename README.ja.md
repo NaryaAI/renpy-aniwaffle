@@ -2,18 +2,23 @@
 
 [English](README.md)
 
-[Ren'Py](https://www.renpy.org)で作ったゲームのキャラクターに声を付けます。プレイヤーの左耳のすぐそばで、ささやかせることもできます。Pythonファイル1つが[Aniwaffle](https://aniwaffle.com?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-ja)でセリフを音声にし、1行ごとのファイルに保存します。セリフが表示されると、Ren'Pyがその音声を再生します。
+[Aniwaffle](https://aniwaffle.com?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-ja)とPythonファイル1つで[Ren'Py](https://www.renpy.org)のセリフに声を付けられます。同じ声で英語と日本語を話せます。笑い声を添えたり、ステレオで片耳にそっとささやいたりできます。
 
-- **日本語も英語も、同じ声。** 言語が変わっても、キャラクターの声は変わりません。
-- **スクリプトに合わせた演技。** `k happy "やあ！"`は、うれしそうに読まれます。ささやき、叫び、笑い声、ため息も使えます。
-- **ヘッドホンで聞く場面やASMRのための、ネイティブのステレオ音声。** セリフを片方の耳のすぐそばや、左右の遠くに置けます。
-- **スクリプトの書き換えは不要。** 完成したゲームはオフラインで遊べます。APIキーは不要です。
+『最後のりんご飴』では、5人分、計30行のセリフに声を付けました。最後の「花火が好き。」を「君が好き。」に書き換え、セリフのID（`f30`）はそのままにして再実行。新しく生成されたのは1行だけで、残り29個の音声ファイルは変わりませんでした。
 
-![サンプルゲーム：こはなとみはるが、プレイヤーの左耳と右耳でささやく](picture.png)
+[![花火大会を舞台にしたデモ「最後のりんご飴」](docs/renpy-one-rewrite.jpg)](https://aniwaffle.com/docs/ja/renpy?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-ja)
+
+[Ren'Pyでの設定と使い方](https://aniwaffle.com/docs/ja/renpy?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-ja)
 
 ## まず聞いてみる
 
+ダウンロードできるのは、星空を見上げる2人の別のシーンです。日本語と英語でそれぞれ6行のセリフが入っています。
+
 [`sample`](sample)のゲームは、キーがなくても声が流れます。[プロジェクトのZIPファイル](https://github.com/NaryaAI/renpy-aniwaffle/archive/refs/heads/main.zip)をダウンロードして展開し、`sample`フォルダをRen'Pyのプロジェクトフォルダにコピーして、ランチャーから起動します。ヘッドホンで聞いてください。最後に、こはなが左耳、みはるが右耳でささやきます。
+
+![こはなとみはる](picture.png)
+
+`sample` を丸ごとコピーし、コピーの `game/script.rpy` で最後の「おやすみなさい。」を「いい夢を。」に変更します。下の手順2のコマンドでコピー先を指定し、末尾に `--all --dry-run` を付けます。送信予定は1行、音声ありは11行です。文を戻すと送信予定は0行になります。IDが変わるため、元の音声が使われなくなったという表示も出ます。確認にはキーもクレジットも不要です。
 
 ## 3つの手順で声を付ける
 
@@ -44,6 +49,8 @@ narrator =
 **3. 声を作る。** 手順2のコマンドにプロジェクトのパスを指定して、もう一度実行します。送信するセリフの数を確認します。送信するセリフがあれば、案内に従ってAPIキーを貼り付け、`y`を入力します。生成が終わったらゲームを起動します。
 
 ## もう一度実行する前に
+
+生成前にプロジェクトを丸ごとコピーします。元に戻すときはスクリプト、設定、音声、`aniwaffle-voiced.json` を一緒に復元してください。
 
 続きを書いたら、同じコマンドを実行します。送信されるのは、新しいセリフと変更したセリフだけです。先に確かめるには、`--all --dry-run`を付けます。
 
@@ -100,7 +107,7 @@ m rightear "右の耳には、わたし。"
 - **接続が切れたら、24時間以内に同じAPIキーでもう一度実行してください。** `aniwaffle-orders.json`を残し、セリフの識別子、ボイス、モデル、タグを含むテキストは変えないでください。生成済みの音声を追加料金なしで取得できます。音声が残っていないという警告が出た場合は、次の生成で再びクレジットがかかることがあります。
 - **別のテイクがほしいとき**は、ツールが作ったそのセリフのファイルを消して、もう一度実行します。クレジットがかかります。
 
-通常のFreeプランは個人利用向けです。商用作品にはKohana、Miharu、Shihoなど商用利用可能なボイスを選び、[生成時の利用条件](https://aniwaffle.com/docs/ja/api-reference?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-ja#billing)を確認してください。
+Aniwaffle提供のボイスを商用作品で使う場合は、商用利用可の表示と、**生成時点**での[利用条件](https://aniwaffle.com/docs/ja/api-reference#billing)を確認してください。有料プラン、期間内のCreator特典、早期アクセス時の有料残高のいずれかが必要です。自分で作成したボイスは、元の音声や話者の許諾範囲を[利用規約](https://aniwaffle.com/terms.html#commercial-use)で確認してください。
 
 ## 動作環境と制限
 

@@ -2,18 +2,23 @@
 
 [日本語](README.ja.md)
 
-Character voices for your [Ren'Py](https://www.renpy.org) game, down to a whisper at the player's left ear. One Python file has [Aniwaffle](https://aniwaffle.com?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-en) speak your lines and saves a sound file for each. Ren'Py plays it when the line appears.
+Voice a [Ren'Py](https://www.renpy.org) game with [Aniwaffle](https://aniwaffle.com?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-en) and one Python file. Keep the same voice in English and Japanese, cue a laugh, or bring a whisper close to one ear in stereo.
 
-- **One voice for English and Japanese.** Your character sounds like the same person in both.
-- **Acting that follows your script.** `k happy "Hi!"` is spoken happily. Characters whisper, shout, laugh and sigh.
-- **Native stereo for headphone and ASMR scenes.** Place a line close to one ear or far away on one side.
-- **Nothing to change in your script.** The finished game plays offline, and players need no key.
+We voiced 30 lines for five characters in *One Last Candy Apple*. Then we changed “I love fireworks” to “I love you” and kept the line ID `f30`. Only that last line was generated again. The other 29 audio files stayed identical.
 
-![The sample game: Kohana and Miharu whisper into the player's left and right ear](picture.png)
+[![Friends at the fireworks festival in One Last Candy Apple](docs/renpy-one-rewrite.jpg)](https://aniwaffle.com/docs/renpy?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-en)
+
+[Read the Ren'Py setup guide](https://aniwaffle.com/docs/renpy?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-en)
 
 ## Hear it first
 
-The game in [`sample`](sample) speaks without a key. Download and extract the [project ZIP](https://github.com/NaryaAI/renpy-aniwaffle/archive/refs/heads/main.zip), copy `sample` to your Ren'Py projects folder and launch it from the Ren'Py launcher. Put on headphones: at the end Kohana whispers into your left ear and Miharu into your right.
+The download is a separate two-character stargazing scene with six lines in each language, English and Japanese.
+
+The game in [`sample`](sample) speaks without a key. Download and extract the [project ZIP](https://github.com/NaryaAI/renpy-aniwaffle/archive/refs/heads/main.zip), copy `sample` to your Ren'Py projects folder and launch it from the Ren'Py launcher. Put on headphones. At the end Kohana whispers into your left ear and Miharu into your right.
+
+![Kohana and Miharu](picture.png)
+
+Copy the whole `sample` project and change `Good night.` to `Sweet dreams.` in the copy of `game/script.rpy`. Point the step 2 command below at your copy and append `--all --dry-run`. Expect one line queued and 11 already voiced. Change the text back to queue zero. The old file may be listed as unused because this edit changes the line ID. This check needs no key or credits.
 
 ## Voice your game in three steps
 
@@ -44,6 +49,8 @@ These are Kohana and Miharu. Shiho is `builtin_voice_069`. To list compatible vo
 **3. Let them speak.** Run the step 2 command with your project path again. Check the line count. If there are lines to send, paste your key when prompted and type `y`. Wait for generation to finish, then launch your game.
 
 ## Before you run it again
+
+Back up the whole project before you generate. To undo a take, restore the script, settings, audio and `aniwaffle-voiced.json` together.
 
 After you write more, run the same command. It sends only what is new or changed. To see that first, add `--all --dry-run`:
 
@@ -100,7 +107,7 @@ Speech uses the credits of your Aniwaffle plan. The tool asks before it sends an
 - **If the connection drops, retry within 24 hours with the same API key.** Keep `aniwaffle-orders.json` and leave the line ID, voice, model and tagged text unchanged. The tool can then retrieve a completed take without a second charge. If it warns that the audio is gone, the next order may cost credits again.
 - **For another take**, delete the file the tool made for that line and run the command again. That costs credits.
 
-The standard Free plan is for personal use. For commercial projects, use a commercially licensed voice such as Kohana, Miharu or Shiho and check your [eligibility at generation time](https://aniwaffle.com/docs/api-reference?utm_source=github&utm_medium=referral&utm_campaign=integration-renpy-en#billing).
+For commercial projects using Aniwaffle-provided voices, check the Commercial label and your [eligibility at generation time](https://aniwaffle.com/docs/api-reference#billing). You need a paid plan, an active Creator gift or a remaining paid early access balance. For custom voices, check your permissions for the speaker and source recording under the [Terms of Use](https://aniwaffle.com/terms.html#commercial-use).
 
 ## Good to know
 
